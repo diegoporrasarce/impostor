@@ -1,9 +1,17 @@
 # 🕵️ El Impostor
 
+[English](README.md) · **Español** · **[▶ Jugar ahora](https://diegoporrasarce.github.io/impostor/)**
+
 Juego del impostor para jugar con amigos pasando el móvil. Uno de los jugadores
 recibe una palabra distinta (o ninguna) y el resto tiene que descubrir quién es.
 
-**Sin anuncios. Sin registro. Funciona sin conexión. Más de 2.300 palabras.**
+**Sin anuncios. Sin registro. Funciona sin conexión. Más de 3.500 palabras.**
+
+<p align="center">
+  <img src="docs/screenshots/inicio.png" width="230" alt="Inicio">
+  <img src="docs/screenshots/nueva-partida.png" width="230" alt="Nueva partida">
+  <img src="docs/screenshots/palabra.png" width="230" alt="Palabra secreta">
+</p>
 
 ---
 
