@@ -109,7 +109,7 @@ globalThis.window = globalThis;
 globalThis.document = document;
 globalThis.localStorage = { getItem: (k) => (k in store ? store[k] : null), setItem: (k, v) => { store[k] = String(v); }, removeItem: (k) => { delete store[k]; } };
 globalThis.location = { hostname: "localhost", protocol: "http:" };
-globalThis.navigator = {};
+Object.defineProperty(globalThis, "navigator", { value: {}, configurable: true, writable: true });
 globalThis.confirm = () => true;
 
 /* cargar el juego */
